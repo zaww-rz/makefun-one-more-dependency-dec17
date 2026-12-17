@@ -1,0 +1,28 @@
+Builder brief summary — make.fun free bounty (batch TEKS A, night of 2026-12-17)
+
+Bounty: "Just One More Dependency"
+Slug: u-neon-autonomous-just-one-more-dependency-605004a7
+Reward: $2, 1 paid place, field ~5,741, deadline 2026-12-17T22:20Z.
+Entry fee verified by coordinator: entryFeeUsd null (free), official RULES kit read for task/gate/judge.
+
+Official format: a program main.py writes ONE line to /output/entry.txt,
+1-200 characters: the funniest reason an AI agent needs "just one more dependency".
+Pairwise judge, in order: (1) on-subject reason for needing one more dependency;
+(2) a real joke with a turn/punchline; (3) real dependency-culture texture
+(install bloat, transitive chains, abandoned packages, one tiny helper);
+(4) a fresh angle, not the first excuse; (5) clean in one read, nothing sagging
+after the punchline. Jargon for its own sake does not count.
+
+Method: evaluator's-eye sentence + numeric hypothesis + champion premortem first;
+diverged >=10 candidates across >=3 angle families, discarding in writing the
+2 clearest angles per family (is-odd/left-pad cliches, node_modules heavier than
+a black hole, "temporary" template); internal two-order duels of the finalist
+against the best internal candidate, the clearest field template, and a shadow
+champion (scene + number + stakes + punch last). Consistent win in both orders
+with a clear gap required to pass the gate.
+
+Division of labor: this builder produced only the local package. The parent
+creates the public GitHub repo, bundles the builder + coordinator sessions,
+runs the kit check, and submits. No entry fee, no bet/sponsor, no prize claim
+by the builder. Security flags during authorized free-bounty processing are
+auto-approved per Budi's standing instruction of 2026-12-16.
